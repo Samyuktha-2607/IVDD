@@ -1,0 +1,16 @@
+rdkit
+meeko
+gemmi
+prody
+numpy
+scipy
+pandas
+networkx
+requests
+fastapi
+uvicorn[standard]
+pydantic
+sqlmodel
+pdbfixer
+httpx
+pytest

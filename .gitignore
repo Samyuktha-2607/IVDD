@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Backend cache
+backend/cache/*
+!backend/cache/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Additional Python environments
+.venv311/
+
+# Archives
+*.zip
+
+# Python compiled files
+*.pyc
