@@ -1,0 +1,34 @@
+﻿{
+  "experiment": {
+    "ligand": "Curcumin",
+    "protein": "MMP-13",
+    "pdb_id": "2OW9",
+    "vina_score_kcal_mol": -10.056,
+    "plip_version": "3.0.0",
+    "ligand_residue": "UNL:A:1",
+    "ligand_heavy_atoms": 27,
+    "hydrogen_bonds": 0,
+    "hydrophobic_contacts": 8,
+    "pi_stacking_interactions": 2
+  },
+  "hydrophobic_interactions": [
+    {"residue": "LEU", "residue_number": 197, "distance_angstrom": 3.69},
+    {"residue": "LEU", "residue_number": 197, "distance_angstrom": 3.84},
+    {"residue": "LEU", "residue_number": 197, "distance_angstrom": 3.40},
+    {"residue": "HIS", "residue_number": 201, "distance_angstrom": 3.73},
+    {"residue": "LEU", "residue_number": 218, "distance_angstrom": 3.91},
+    {"residue": "TYR", "residue_number": 223, "distance_angstrom": 3.56},
+    {"residue": "LYS", "residue_number": 228, "distance_angstrom": 3.94},
+    {"residue": "PHE", "residue_number": 231, "distance_angstrom": 3.88}
+  ],
+  "pi_stacking_interactions": [
+    {"residue": "TYR", "residue_number": 225, "distance_angstrom": 5.33, "geometry": "T-shaped"},
+    {"residue": "PHE", "residue_number": 231, "distance_angstrom": 5.36, "geometry": "T-shaped"}
+  ],
+  "interpretation": {
+    "hydrogen_bonds_detected": false,
+    "water_bridges_detected": false,
+    "salt_bridges_detected": false,
+    "evidence_type": "Computational prediction from a docked pose; not experimental validation."
+  }
+}

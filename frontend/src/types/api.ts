@@ -91,3 +91,35 @@ export interface PipelineResponse {
   consensus: ConsensusResult
   disclaimer: string
 }
+export interface PLIPInteraction {
+  residue: string
+  residue_number: number
+  distance_angstrom: number
+}
+
+export interface PLIPPiStacking extends PLIPInteraction {
+  geometry: string
+}
+
+export interface PLIPResponse {
+  experiment: {
+    ligand: string
+    protein: string
+    pdb_id: string
+    vina_score_kcal_mol: number
+    plip_version: string
+    ligand_residue: string
+    ligand_heavy_atoms: number
+    hydrogen_bonds: number
+    hydrophobic_contacts: number
+    pi_stacking_interactions: number
+  }
+  hydrophobic_interactions: PLIPInteraction[]
+  pi_stacking_interactions: PLIPPiStacking[]
+  interpretation: {
+    hydrogen_bonds_detected: boolean
+    water_bridges_detected: boolean
+    salt_bridges_detected: boolean
+    evidence_type: string
+  }
+}

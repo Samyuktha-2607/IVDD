@@ -1,20 +1,32 @@
-import { useMemo, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { BarChart3, Download } from 'lucide-react'
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import PageHeader from '../components/PageHeader'
 import Disclaimer from '../components/Disclaimer'
 import { loadSessionResult, downloadJson } from '../utils/storage'
 import type { PipelineResponse } from '../types/api'
-import { calculateLigandEfficiency, calculateConsensus } from '../services/api'
+import {
+  calculateLigandEfficiency,
+  calculateConsensus,
+  getCurcuminMMP13Interactions,
+} from '../services/api'
 import { useApi } from '../hooks/useApi'
-import type { LigandEfficiencyResponse, ConsensusResponse } from '../types/api'
+import type {
+  LigandEfficiencyResponse,
+  ConsensusResponse,
+  PLIPResponse,
+} from '../types/api'
 import { ErrorMessage, Loading } from '../components/Status'
 
 export default function Results() {
   const pipeline = loadSessionResult<PipelineResponse>('discdocknet.pipeline')
   const efficiency = useApi<LigandEfficiencyResponse>()
   const consensus = useApi<ConsensusResponse>()
+  const plip = useApi<PLIPResponse>()
   const [affinity, setAffinity] = useState(-7)
+  useEffect(() => {
+  plip.execute(() => getCurcuminMMP13Interactions())
+}, [])
   const [heavyAtoms, setHeavyAtoms] = useState(1)
   const [consensusJson, setConsensusJson] = useState('{"target-a":{"ligand-a":-8,"ligand-b":-7}}')
 
@@ -52,6 +64,128 @@ export default function Results() {
     <div className="mx-auto max-w-6xl px-5 py-8 sm:px-8">
       <PageHeader eyebrow="Analysis results" title="Docking results" description="Actual pipeline responses stored for this browser session." icon={BarChart3} />
       <Disclaimer />
+
+{/* PLIP Molecular Interaction Results */}
+<section className="card mt-6 p-5 sm:p-6">
+  <div className="flex flex-wrap items-center justify-between gap-3">
+    <div>
+      <p className="section-label">Molecular interaction analysis</p>
+      <h2 className="mt-2 text-xl font-semibold text-slate-800">
+        Curcumin – MMP-13
+      </h2>
+      <p className="mt-1 text-sm text-slate-500">
+        PLIP {plip.data?.experiment.plip_version ?? '3.0.0'} interaction analysis
+      </p>
+    </div>
+    <button
+      className="button-secondary"
+      onClick={() => plip.execute(() => getCurcuminMMP13Interactions())}
+      disabled={plip.loading}
+    >
+      {plip.loading ? 'Loading...' : 'Refresh interactions'}
+    </button>
+  </div>
+
+  {plip.loading && <Loading label="Loading molecular interactions..." />}
+  <ErrorMessage message={plip.error} />
+
+  {plip.data && (
+    <div className="mt-6 space-y-6">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="rounded-xl bg-slate-50 p-4">
+          <p className="text-xs text-slate-500">Docking score</p>
+          <p className="mt-2 text-2xl font-bold">
+            {plip.data.experiment.vina_score_kcal_mol.toFixed(3)}
+          </p>
+          <p className="text-xs text-slate-500">kcal/mol</p>
+        </div>
+        <div className="rounded-xl bg-slate-50 p-4">
+          <p className="text-xs text-slate-500">Hydrophobic contacts</p>
+          <p className="mt-2 text-2xl font-bold">
+            {plip.data.experiment.hydrophobic_contacts}
+          </p>
+        </div>
+        <div className="rounded-xl bg-slate-50 p-4">
+          <p className="text-xs text-slate-500">Pi-stacking</p>
+          <p className="mt-2 text-2xl font-bold">
+            {plip.data.experiment.pi_stacking_interactions}
+          </p>
+        </div>
+        <div className="rounded-xl bg-slate-50 p-4">
+          <p className="text-xs text-slate-500">Hydrogen bonds</p>
+          <p className="mt-2 text-2xl font-bold">
+            {plip.data.experiment.hydrogen_bonds}
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h3 className="font-semibold text-slate-800">
+          Hydrophobic interactions
+        </h3>
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-50 text-xs uppercase text-slate-500">
+              <tr>
+                <th className="px-4 py-3">Residue</th>
+                <th className="px-4 py-3">Residue number</th>
+                <th className="px-4 py-3">Distance</th>
+              </tr>
+            </thead>
+            <tbody>
+              {plip.data.hydrophobic_interactions.map((item, index) => (
+                <tr key={index} className="border-t border-slate-100">
+                  <td className="px-4 py-3 font-medium">{item.residue}</td>
+                  <td className="px-4 py-3">{item.residue_number}</td>
+                  <td className="px-4 py-3">
+                    {item.distance_angstrom.toFixed(2)} Å
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h3 className="font-semibold text-slate-800">
+          Pi-stacking interactions
+        </h3>
+        <div className="mt-3 space-y-2">
+          {plip.data.pi_stacking_interactions.map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-wrap justify-between gap-2 rounded-lg border border-slate-200 p-3 text-sm"
+            >
+              <span className="font-medium">
+                {item.residue}{item.residue_number}
+              </span>
+              <span>{item.geometry}</span>
+              <span>{item.distance_angstrom.toFixed(2)} Å</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="rounded-xl bg-slate-50 p-4 text-sm">
+        <h3 className="font-semibold">Interaction summary</h3>
+        <p className="mt-2">
+          Hydrogen bonds: {plip.data.interpretation.hydrogen_bonds_detected ? 'Detected' : 'Not detected'}
+        </p>
+        <p>
+          Water bridges: {plip.data.interpretation.water_bridges_detected ? 'Detected' : 'Not detected'}
+        </p>
+        <p>
+          Salt bridges: {plip.data.interpretation.salt_bridges_detected ? 'Detected' : 'Not detected'}
+        </p>
+        <p className="mt-3 text-xs text-slate-500">
+          {plip.data.interpretation.evidence_type}
+        </p>
+      </div>
+    </div>
+  )}
+</section>
+
       {!pipeline ? (
         <div className="card mt-6 grid min-h-64 place-items-center p-6 text-center">
           <div><p className="font-semibold text-slate-800">No pipeline results available</p><p className="mt-2 text-sm text-slate-500">Run the molecular docking pipeline to create a result set.</p></div>

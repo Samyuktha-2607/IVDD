@@ -7,6 +7,7 @@ import type {
   LigandEfficiencyResponse,
   PipelineRequest,
   PipelineResponse,
+  PLIPResponse,
   StringRequest,
   StringResponse,
 } from '../types/api'
@@ -16,7 +17,7 @@ export const API_BASE_URL =
 
 export const api = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 120000,
+  timeout: 600000,
   headers: { 'Content-Type': 'application/json' },
 })
 
@@ -36,4 +37,8 @@ export const runStringAnalysis = (payload: StringRequest) =>
 
 export const runPipeline = (payload: PipelineRequest) =>
   api.post<PipelineResponse>('/pipeline/run', payload).then((response) => response.data)
+export const getCurcuminMMP13Interactions = () =>
+  api
+    .get<PLIPResponse>('/interactions/curcumin-mmp13')
+    .then((response) => response.data)
 

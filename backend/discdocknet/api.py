@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any
+import json
 
 import requests
 from fastapi import FastAPI, HTTPException
@@ -129,3 +131,26 @@ def run_pipeline(request: PipelineRequest) -> dict[str, Any]:
         )
     except (FileNotFoundError, RuntimeError, ValueError) as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
+@app.get("/interactions/curcumin-mmp13")
+def get_curcumin_mmp13_interactions() -> dict[str, Any]:
+    result_file = (
+        Path(__file__).resolve().parent.parent
+        / "data"
+        / "results"
+        / "curcumin_mmp13_plip.json"
+    )
+
+    if not result_file.exists():
+        raise HTTPException(
+            status_code=404,
+            detail="PLIP interaction results not found.",
+        )
+
+    try:
+        with result_file.open(encoding="utf-8-sig") as file:
+            return json.load(file)
+    except (json.JSONDecodeError, OSError) as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Could not read PLIP results: {exc}",
+        ) from exc
