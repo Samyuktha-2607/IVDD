@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import os
 import re
+import shutil
 import subprocess
 import tempfile
 from pathlib import Path
@@ -15,6 +16,52 @@ class DockingDependencyError(RuntimeError):
     """Raised when the Vina executable is unavailable."""
 
 
+def get_vina_version() -> str:
+    """Return the version reported by the configured AutoDock Vina executable."""
+    vina_executable = Path(
+        os.environ.get(
+            "VINA_EXECUTABLE",
+            r"C:\Vina\vina.exe",
+        )
+    )
+    if not vina_executable.is_file():
+        raise DockingDependencyError(
+            f"Vina executable not found: {vina_executable}"
+        )
+
+    try:
+        result = subprocess.run(
+            [str(vina_executable), "--version"],
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=30,
+        )
+    except subprocess.TimeoutExpired as exc:
+        raise DockingDependencyError("Vina version query timed out") from exc
+    except OSError as exc:
+        raise DockingDependencyError(
+            f"Could not query Vina version: {exc}"
+        ) from exc
+
+    if result.returncode != 0:
+        raise DockingDependencyError(
+            "Vina version query failed:\n"
+            + result.stdout
+            + "\n"
+            + result.stderr
+        )
+
+    version_lines = [
+        line.strip()
+        for line in (result.stdout + "\n" + result.stderr).splitlines()
+        if line.strip()
+    ]
+    if not version_lines:
+        raise DockingDependencyError("Vina returned no version information")
+    return version_lines[0]
+
+
 def run_vina_docking(
     receptor_pdbqt: str,
     ligand_pdbqt: str,
@@ -22,6 +69,7 @@ def run_vina_docking(
     box_size: tuple[float, float, float] = (20.0, 20.0, 20.0),
     exhaustiveness: int = 8,
     seed: int = 0,
+    pose_output_path: str | Path | None = None,
 ) -> list[dict[str, Any]]:
     """Run real Vina docking and return poses with scores."""
 
@@ -129,6 +177,11 @@ def run_vina_docking(
                 "Vina produced no readable docking poses. "
                 "Check the input PDBQT files and Vina output."
             )
+
+        if pose_output_path is not None:
+            destination = Path(pose_output_path)
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(output_file, destination)
 
         return poses
 
