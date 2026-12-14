@@ -5,38 +5,38 @@
   "compounds": [
     {
       "id": "Curcumin",
-      "ligand_path": "prepared/Curcumin.pdbqt",
+      "ligand_path": "prepared/Curcumin_CID_969516.pdbqt",
       "heavy_atom_count": 27,
-      "confidence": "preparation provenance incomplete",
-      "provenance": "Existing PDBQT file; heavy-atom count is recorded in data/results/curcumin_mmp13_plip.json. Preparation procedure has not been independently verified."
+      "confidence": "PubChem structure computationally prepared; not experimentally validated",
+      "provenance": "PubChem CID 969516; source record and preparation details are recorded in prepared/ligand_preparation_manifest.json."
     },
     {
       "id": "Quercetin",
-      "ligand_path": null,
-      "heavy_atom_count": null,
-      "confidence": "not available",
-      "provenance": "No ligand structure or preparation artifact is present in the inspected project."
+      "ligand_path": "prepared/Quercetin_CID_5280343.pdbqt",
+      "heavy_atom_count": 22,
+      "confidence": "PubChem structure computationally prepared; not experimentally validated",
+      "provenance": "PubChem CID 5280343; source record and preparation details are recorded in prepared/ligand_preparation_manifest.json."
     },
     {
       "id": "Resveratrol",
-      "ligand_path": null,
-      "heavy_atom_count": null,
-      "confidence": "not available",
-      "provenance": "No ligand structure or preparation artifact is present in the inspected project."
+      "ligand_path": "prepared/Resveratrol_CID_445154.pdbqt",
+      "heavy_atom_count": 17,
+      "confidence": "PubChem structure computationally prepared; not experimentally validated",
+      "provenance": "PubChem CID 445154; source record and preparation details are recorded in prepared/ligand_preparation_manifest.json."
     },
     {
       "id": "Melatonin",
-      "ligand_path": null,
-      "heavy_atom_count": null,
-      "confidence": "not available",
-      "provenance": "No ligand structure or preparation artifact is present in the inspected project."
+      "ligand_path": "prepared/Melatonin_CID_896.pdbqt",
+      "heavy_atom_count": 17,
+      "confidence": "PubChem structure computationally prepared; not experimentally validated",
+      "provenance": "PubChem CID 896; source record and preparation details are recorded in prepared/ligand_preparation_manifest.json."
     },
     {
       "id": "Baicalein",
-      "ligand_path": null,
-      "heavy_atom_count": null,
-      "confidence": "not available",
-      "provenance": "No ligand structure or preparation artifact is present in the inspected project."
+      "ligand_path": "prepared/Baicalein_CID_5281605.pdbqt",
+      "heavy_atom_count": 20,
+      "confidence": "PubChem structure computationally prepared; not experimentally validated",
+      "provenance": "PubChem CID 5281605; source record and preparation details are recorded in prepared/ligand_preparation_manifest.json."
     }
   ],
   "targets": [

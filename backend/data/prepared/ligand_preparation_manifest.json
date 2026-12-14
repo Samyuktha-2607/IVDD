@@ -1,0 +1,283 @@
+{
+  "manifest_version": 1,
+  "source": "PubChem PUG REST",
+  "chemical_form_assumptions": {
+    "source_form": "PubChem-recorded chemical form retained",
+    "protonation": "No pH-based protonation-state selection performed",
+    "tautomers": "No tautomer enumeration; source tautomer retained",
+    "experimental_validation": false
+  },
+  "compounds": {
+    "Curcumin": {
+      "name": "Curcumin",
+      "source": "PubChem",
+      "source_identifier": {
+        "type": "CID",
+        "value": 969516
+      },
+      "inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+      "pubchem_inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+      "structure_identity_verified": true,
+      "source_sdf_record_type": "3d",
+      "source_sdf_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/969516/SDF?record_type=3d",
+      "source_sdf_sha256": "79a27334e2b9effe036ca75c0585274ccd457a7bc6bd028497073a40fbcdea37",
+      "prepared_sdf_sha256": "9d9d03c54ab028eba89714bfb252dffe7c6f5e6b435e3a302c7f158e492432df",
+      "prepared_pdbqt_sha256": "f1ab49335e4b249610acc4038be0c9c16e1747bef65e905ae2cde8cb390ae9f1",
+      "pubchem_properties_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/969516/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+      "molecular_formula": "C21H20O6",
+      "molecular_weight_g_mol": 368.38499999999976,
+      "pubchem_molecular_weight_g_mol": 368.4,
+      "pubchem_molecular_weight_tolerance_g_mol": 0.050000001,
+      "heavy_atom_count": 27,
+      "files_relative_to_data": {
+        "original_sdf": "raw/ligands/Curcumin_CID_969516.sdf",
+        "prepared_sdf": "prepared/Curcumin_CID_969516_prepared.sdf",
+        "pdbqt": "prepared/Curcumin_CID_969516.pdbqt"
+      },
+      "preparation": {
+        "hydrogens": "explicit hydrogens added with RDKit",
+        "chemical_form": "PubChem-recorded chemical form retained",
+        "protonation_assumption": "No pH-based protonation-state selection was performed.",
+        "tautomer_handling": "No tautomer enumeration was performed; the source tautomer was retained.",
+        "source_had_3d_coordinates": true,
+        "conformer_generation": "PubChem 3D coordinates retained as starting geometry",
+        "geometry_optimization": "MMFF94s",
+        "geometry_optimization_max_iterations": 1000,
+        "optimization_fallback_policy": "UFF only when MMFF94s parameters are unavailable",
+        "optimization_converged": true,
+        "final_force_field_energy_kcal_mol": 49.858942985035114,
+        "pdbqt_preparation": "Meeko MoleculePreparation with default Gasteiger charges"
+      },
+      "pdbqt_validation": {
+        "atom_record_count": 29,
+        "heavy_atom_count": 27,
+        "atom_types": ["A", "C", "HD", "OA"],
+        "torsion_count": 10,
+        "net_partial_charge": 5.551115123125783e-17
+      },
+      "software": {
+        "rdkit": "2026.09.3",
+        "meeko": "0.8.0"
+      },
+      "experimentally_validated": false,
+      "status": "prepared"
+    },
+    "Quercetin": {
+      "name": "Quercetin",
+      "source": "PubChem",
+      "source_identifier": {
+        "type": "CID",
+        "value": 5280343
+      },
+      "inchikey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+      "pubchem_inchikey": "REFJWTPEDVJJIY-UHFFFAOYSA-N",
+      "structure_identity_verified": true,
+      "source_sdf_record_type": "3d",
+      "source_sdf_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5280343/SDF?record_type=3d",
+      "source_sdf_sha256": "47c99996f4b6c3de4198342be84b7c449febc234cc1abd749624106b62bb1fa0",
+      "prepared_sdf_sha256": "66565962357c0caa9d11f9f299e2f66b7e11dd5deeea70a2d37583d26d0f83ae",
+      "prepared_pdbqt_sha256": "4b6472e620431306c8c7206f6ad02e7efc5d4a350363ea21095240b4ddb7361b",
+      "pubchem_properties_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5280343/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+      "molecular_formula": "C15H10O7",
+      "molecular_weight_g_mol": 302.23799999999983,
+      "pubchem_molecular_weight_g_mol": 302.23,
+      "pubchem_molecular_weight_tolerance_g_mol": 0.005000001,
+      "heavy_atom_count": 22,
+      "files_relative_to_data": {
+        "original_sdf": "raw/ligands/Quercetin_CID_5280343.sdf",
+        "prepared_sdf": "prepared/Quercetin_CID_5280343_prepared.sdf",
+        "pdbqt": "prepared/Quercetin_CID_5280343.pdbqt"
+      },
+      "preparation": {
+        "hydrogens": "explicit hydrogens added with RDKit",
+        "chemical_form": "PubChem-recorded chemical form retained",
+        "protonation_assumption": "No pH-based protonation-state selection was performed.",
+        "tautomer_handling": "No tautomer enumeration was performed; the source tautomer was retained.",
+        "source_had_3d_coordinates": true,
+        "conformer_generation": "PubChem 3D coordinates retained as starting geometry",
+        "geometry_optimization": "MMFF94s",
+        "geometry_optimization_max_iterations": 1000,
+        "optimization_fallback_policy": "UFF only when MMFF94s parameters are unavailable",
+        "optimization_converged": true,
+        "final_force_field_energy_kcal_mol": 54.30628735127211,
+        "pdbqt_preparation": "Meeko MoleculePreparation with default Gasteiger charges"
+      },
+      "pdbqt_validation": {
+        "atom_record_count": 27,
+        "heavy_atom_count": 22,
+        "atom_types": ["A", "C", "HD", "OA"],
+        "torsion_count": 6,
+        "net_partial_charge": -0.0010000000000000564
+      },
+      "software": {
+        "rdkit": "2026.09.3",
+        "meeko": "0.8.0"
+      },
+      "experimentally_validated": false,
+      "status": "prepared"
+    },
+    "Resveratrol": {
+      "name": "Resveratrol",
+      "source": "PubChem",
+      "source_identifier": {
+        "type": "CID",
+        "value": 445154
+      },
+      "inchikey": "LUKBXSAWLPMMSZ-OWOJBTEDSA-N",
+      "pubchem_inchikey": "LUKBXSAWLPMMSZ-OWOJBTEDSA-N",
+      "structure_identity_verified": true,
+      "source_sdf_record_type": "3d",
+      "source_sdf_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/445154/SDF?record_type=3d",
+      "source_sdf_sha256": "eac7c951b977acadf48e890edc06c0d4fc2b4f2a338b757dc3c6d0c0a230fee7",
+      "prepared_sdf_sha256": "9cd36782717e85016d317a9157f12830150fcf36715329efdeab9f42c10f66b7",
+      "prepared_pdbqt_sha256": "d7e48218c19de3b7315595c587e88d498173720ff2eb850fe995bdbef233b999",
+      "pubchem_properties_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/445154/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+      "molecular_formula": "C14H12O3",
+      "molecular_weight_g_mol": 228.24700000000007,
+      "pubchem_molecular_weight_g_mol": 228.24,
+      "pubchem_molecular_weight_tolerance_g_mol": 0.005000001,
+      "heavy_atom_count": 17,
+      "files_relative_to_data": {
+        "original_sdf": "raw/ligands/Resveratrol_CID_445154.sdf",
+        "prepared_sdf": "prepared/Resveratrol_CID_445154_prepared.sdf",
+        "pdbqt": "prepared/Resveratrol_CID_445154.pdbqt"
+      },
+      "preparation": {
+        "hydrogens": "explicit hydrogens added with RDKit",
+        "chemical_form": "PubChem-recorded chemical form retained",
+        "protonation_assumption": "No pH-based protonation-state selection was performed.",
+        "tautomer_handling": "No tautomer enumeration was performed; the source tautomer was retained.",
+        "source_had_3d_coordinates": true,
+        "conformer_generation": "PubChem 3D coordinates retained as starting geometry",
+        "geometry_optimization": "MMFF94s",
+        "geometry_optimization_max_iterations": 1000,
+        "optimization_fallback_policy": "UFF only when MMFF94s parameters are unavailable",
+        "optimization_converged": true,
+        "final_force_field_energy_kcal_mol": 4.639584310139657,
+        "pdbqt_preparation": "Meeko MoleculePreparation with default Gasteiger charges"
+      },
+      "pdbqt_validation": {
+        "atom_record_count": 20,
+        "heavy_atom_count": 17,
+        "atom_types": ["A", "C", "HD", "OA"],
+        "torsion_count": 5,
+        "net_partial_charge": 0.0009999999999999454
+      },
+      "software": {
+        "rdkit": "2026.09.3",
+        "meeko": "0.8.0"
+      },
+      "experimentally_validated": false,
+      "status": "prepared"
+    },
+    "Melatonin": {
+      "name": "Melatonin",
+      "source": "PubChem",
+      "source_identifier": {
+        "type": "CID",
+        "value": 896
+      },
+      "inchikey": "DRLFMBDRBRZALE-UHFFFAOYSA-N",
+      "pubchem_inchikey": "DRLFMBDRBRZALE-UHFFFAOYSA-N",
+      "structure_identity_verified": true,
+      "source_sdf_record_type": "3d",
+      "source_sdf_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/896/SDF?record_type=3d",
+      "source_sdf_sha256": "7d6a807332cb547019f57a6233362d3829bc54bc11ed3fc4516ed27f1eca1a9e",
+      "prepared_sdf_sha256": "daa57925430809ddefe01933b58d6b4ee375b2fa8f9fb27f6b2770c518d3e216",
+      "prepared_pdbqt_sha256": "f765a3b66b43d21357f64481d3cc7112a930bef02aa1840947e7a95d32db66da",
+      "pubchem_properties_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/896/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+      "molecular_formula": "C13H16N2O2",
+      "molecular_weight_g_mol": 232.2830000000001,
+      "pubchem_molecular_weight_g_mol": 232.28,
+      "pubchem_molecular_weight_tolerance_g_mol": 0.005000001,
+      "heavy_atom_count": 17,
+      "files_relative_to_data": {
+        "original_sdf": "raw/ligands/Melatonin_CID_896.sdf",
+        "prepared_sdf": "prepared/Melatonin_CID_896_prepared.sdf",
+        "pdbqt": "prepared/Melatonin_CID_896.pdbqt"
+      },
+      "preparation": {
+        "hydrogens": "explicit hydrogens added with RDKit",
+        "chemical_form": "PubChem-recorded chemical form retained",
+        "protonation_assumption": "No pH-based protonation-state selection was performed.",
+        "tautomer_handling": "No tautomer enumeration was performed; the source tautomer was retained.",
+        "source_had_3d_coordinates": true,
+        "conformer_generation": "PubChem 3D coordinates retained as starting geometry",
+        "geometry_optimization": "MMFF94s",
+        "geometry_optimization_max_iterations": 1000,
+        "optimization_fallback_policy": "UFF only when MMFF94s parameters are unavailable",
+        "optimization_converged": true,
+        "final_force_field_energy_kcal_mol": 0.1041554676676908,
+        "pdbqt_preparation": "Meeko MoleculePreparation with default Gasteiger charges"
+      },
+      "pdbqt_validation": {
+        "atom_record_count": 19,
+        "heavy_atom_count": 17,
+        "atom_types": ["A", "C", "HD", "N", "OA"],
+        "torsion_count": 4,
+        "net_partial_charge": -0.0010000000000000148
+      },
+      "software": {
+        "rdkit": "2026.09.3",
+        "meeko": "0.8.0"
+      },
+      "experimentally_validated": false,
+      "status": "prepared"
+    },
+    "Baicalein": {
+      "name": "Baicalein",
+      "source": "PubChem",
+      "source_identifier": {
+        "type": "CID",
+        "value": 5281605
+      },
+      "inchikey": "FXNFHKRTJBSTCS-UHFFFAOYSA-N",
+      "pubchem_inchikey": "FXNFHKRTJBSTCS-UHFFFAOYSA-N",
+      "structure_identity_verified": true,
+      "source_sdf_record_type": "3d",
+      "source_sdf_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5281605/SDF?record_type=3d",
+      "source_sdf_sha256": "049fc233dea4b81d796306b67dd04ba74b5407424a102d14427e6051b791cf23",
+      "prepared_sdf_sha256": "4be28a6ebe0e86d8cf80132bd3a7b52de02e2982fcbf797313a85b5e09ff0213",
+      "prepared_pdbqt_sha256": "dbfd7b9bd9dd7b8cfeb1139374787e37363085512be586a745400040b5041bf7",
+      "pubchem_properties_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5281605/property/MolecularFormula,MolecularWeight,InChIKey/JSON",
+      "molecular_formula": "C15H10O5",
+      "molecular_weight_g_mol": 270.2399999999998,
+      "pubchem_molecular_weight_g_mol": 270.24,
+      "pubchem_molecular_weight_tolerance_g_mol": 0.005000001,
+      "heavy_atom_count": 20,
+      "files_relative_to_data": {
+        "original_sdf": "raw/ligands/Baicalein_CID_5281605.sdf",
+        "prepared_sdf": "prepared/Baicalein_CID_5281605_prepared.sdf",
+        "pdbqt": "prepared/Baicalein_CID_5281605.pdbqt"
+      },
+      "preparation": {
+        "hydrogens": "explicit hydrogens added with RDKit",
+        "chemical_form": "PubChem-recorded chemical form retained",
+        "protonation_assumption": "No pH-based protonation-state selection was performed.",
+        "tautomer_handling": "No tautomer enumeration was performed; the source tautomer was retained.",
+        "source_had_3d_coordinates": true,
+        "conformer_generation": "PubChem 3D coordinates retained as starting geometry",
+        "geometry_optimization": "MMFF94s",
+        "geometry_optimization_max_iterations": 1000,
+        "optimization_fallback_policy": "UFF only when MMFF94s parameters are unavailable",
+        "optimization_converged": true,
+        "final_force_field_energy_kcal_mol": 34.64281862113376,
+        "pdbqt_preparation": "Meeko MoleculePreparation with default Gasteiger charges"
+      },
+      "pdbqt_validation": {
+        "atom_record_count": 23,
+        "heavy_atom_count": 20,
+        "atom_types": ["A", "C", "HD", "OA"],
+        "torsion_count": 4,
+        "net_partial_charge": -0.0009999999999999454
+      },
+      "software": {
+        "rdkit": "2026.09.3",
+        "meeko": "0.8.0"
+      },
+      "experimentally_validated": false,
+      "status": "prepared"
+    }
+  },
+  "generated_at_utc": "2026-12-14T05:12:33.108373+00:00"
+}

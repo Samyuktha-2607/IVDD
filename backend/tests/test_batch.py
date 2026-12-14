@@ -169,8 +169,8 @@ def test_study_manifest_skips_without_calling_vina(tmp_path, monkeypatch):
     )
 
     assert summary["total_combinations"] == 25
-    assert summary["counts"]["skipped_missing_inputs"] == 24
-    assert summary["counts"]["skipped_unvalidated_site"] == 1
+    assert summary["counts"]["skipped_missing_inputs"] == 20
+    assert summary["counts"]["skipped_unvalidated_site"] == 5
     assert summary["counts"]["completed"] == 0
     assert summary["counts"]["failed"] == 0
 

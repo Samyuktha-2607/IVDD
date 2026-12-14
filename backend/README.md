@@ -50,3 +50,72 @@ queries the configured Vina executable version before starting eligible jobs.
 The checked-in manifest intentionally leaves unverified site geometry and
 missing structures unset, so it reports skipped pairs and does not start
 docking until those fields are supplied and validated.
+
+## Reproducible PubChem ligand preparation
+
+The ligand preparation workflow retrieves the five named compounds by their
+verified PubChem Compound IDs (CIDs), saves the downloaded SDF records under
+`data/raw/ligands/`, and writes hydrogenated/optimized SDF plus Meeko-generated
+PDBQT files under `data/prepared/`. Outputs use CID-qualified names and do not
+replace the existing `Curcumin.pdbqt` or `data/raw/Curcumin.sdf`.
+
+Verified PubChem identifiers:
+
+| Compound | PubChem CID |
+| --- | ---: |
+| Curcumin | 969516 |
+| Quercetin | 5280343 |
+| Resveratrol | 445154 |
+| Melatonin | 896 |
+| Baicalein | 5281605 |
+
+Run from the `backend` directory using the environment that has the declared
+RDKit and Meeko requirements:
+
+```bash
+python -m discdocknet.ligand_prep
+```
+
+The workflow requests the PubChem 3D SDF record first and uses the PubChem 2D
+record only when the 3D record is unavailable. It preserves the exact retrieved
+record in `data/raw/ligands/`, adds explicit hydrogens with RDKit, generates
+coordinates deterministically with ETKDGv3 (seed 2026) only for 2D inputs, and
+minimizes geometry with MMFF94s (UFF only if MMFF parameters are unavailable).
+RDKit-derived formula and molecular weight are checked against PubChem
+properties before Meeko creates the PDBQT output. Source URLs, CIDs, source
+InChIKeys, source SDF SHA-256 hashes, prepared SDF/PDBQT SHA-256 hashes, actual
+heavy-atom counts, preparation settings, software versions, and output paths
+are recorded in `data/prepared/ligand_preparation_manifest.json`. Successful
+file paths and heavy-atom counts are synchronized to
+`data/study_manifest.json`; target/site metadata is not changed.
+
+The source SDF structure is checked against the CID’s PubChem formula,
+molecular-weight precision, and InChIKey, plus the configured expected
+InChIKey. PDBQT validation checks atom-record fields, finite coordinates and
+partial charges, supported AutoDock/Vina atom types, exact heavy-atom coverage,
+ROOT/ENDROOT structure, balanced BRANCH/ENDBRANCH records, and TORSDOF
+consistency. All replacement files and manifests are first created and
+validated in a temporary staging directory. A failed fetch, preparation, or
+validation leaves the active files and manifests untouched. `--overwrite`
+backs up the previous generation under `data/backups/` only after staging
+succeeds, then atomically replaces each file; a replacement error triggers
+rollback from those backups. The existing Curcumin files remain untouched
+because generated outputs use distinct CID-qualified filenames.
+
+Chemical-form limitation: the current workflow retains PubChem's recorded
+chemical form and adds hydrogens according to that structure. It performs no
+pH-based protonation-state selection and no tautomer enumeration. The chosen
+form is therefore a preparation assumption, not a biologically validated
+protonation or tautomer state.
+
+This workflow only prepares ligand structures; it never runs protein docking
+and does not mark structures or binding sites as experimentally validated.
+PubChem structures are database records and the generated conformers and
+PDBQT files are computational preparation products, not experimentally
+validated structures. Offline tests cover both local 2D and 3D ethanol
+fixtures, torsion-tree validation, and overwrite failure/rollback paths using
+mocked PubChem responses:
+
+```bash
+python -m pytest -q
+```
