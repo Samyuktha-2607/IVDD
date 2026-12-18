@@ -57,8 +57,11 @@ export default function Dashboard() {
             <li className="flex justify-between border-b border-slate-100 pb-3"><span>Ligand efficiency</span><span className="font-medium text-teal-700">Available</span></li>
             <li className="flex justify-between border-b border-slate-100 pb-3"><span>Consensus ranking</span><span className="font-medium text-teal-700">Available</span></li>
             <li className="flex justify-between border-b border-slate-100 pb-3"><span>STRING + MCC analysis</span><span className="font-medium text-teal-700">Available</span></li>
-            <li className="flex justify-between"><span>Real Vina pipeline</span><span className="font-medium text-amber-600">Pending setup</span></li>
+            <li className="flex justify-between gap-4"><span>Real Vina pipeline</span><span className="text-right font-medium text-amber-600">Vina executable available — validated docking workflow pending.</span></li>
           </ul>
+          <p className="mt-4 text-sm leading-6 text-slate-600">
+            Vina is installed, but validated receptor preparation and reproducible docking inputs are still pending.
+          </p>
         </article>
         <article className="card p-6">
           <p className="section-label">Data availability</p>

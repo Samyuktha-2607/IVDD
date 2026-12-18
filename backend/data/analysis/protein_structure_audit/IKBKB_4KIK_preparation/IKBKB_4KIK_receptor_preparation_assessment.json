@@ -1,0 +1,97 @@
+{
+  "status": "read_only_assessment",
+  "target": "IKBKB",
+  "pdb_id": "4KIK",
+  "final_decision": "NO-GO",
+  "candidate_receptor_pdbqt_generated": false,
+  "docking_run": false,
+  "environment": {
+    "vina": {
+      "executable": "C:\\Vina\\vina.exe",
+      "version": "1.2.7",
+      "verified": true
+    },
+    "python": "3.11.9",
+    "meeko": "0.8.0",
+    "gemmi": "0.7.5",
+    "prody_installed": false
+  },
+  "input": {
+    "original": "backend/data/raw/protein_structures/4KIK.cif",
+    "preserved_copy": "4KIK_original_copy.cif",
+    "sha256": "7b386bcfadefd88bfa60dea60880af16c9bb358e9118dba3ccdcc2bca490d2d3"
+  },
+  "structure": {
+    "experimental_method": "X-RAY DIFFRACTION",
+    "resolution_angstrom": 2.83,
+    "observed_chains": {
+      "A": 619,
+      "B": 650
+    },
+    "assembly": "PISA author-and-software-defined dimeric assembly, count 2",
+    "metals": "none reported"
+  },
+  "KSA_A800": {
+    "atoms": 35,
+    "chain": "A",
+    "residue": 800,
+    "5A_residue_neighborhood": [
+      "LEU21", "GLY22", "THR23", "VAL29", "ALA42", "LYS44", "GLU61",
+      "VAL74", "MET96", "GLU97", "TYR98", "CYS99", "GLY102", "ASP103",
+      "GLU149", "ASN150", "VAL152", "ILE165", "ASP166"
+    ],
+    "waters_within_8A": {
+      "HOH915": 7.54,
+      "HOH960": 7.3
+    }
+  },
+  "chain_B_contribution": {
+    "polymer_residue_within_8A": 0,
+    "pocket_necessity": "No coordinate chain-B residue contributes within 8 A.",
+    "dimer_or_interface_necessity": "Unresolved; deposited dimer assembly and interface relevance must be reviewed.",
+    "constraint": "Do not silently remove chain B or interface residues."
+  },
+  "missing_residue_metadata": {
+    "total_records": 85,
+    "chain_A_pocket_region_candidates": [
+      {"auth_residue_range": "24-26", "comp_ids": ["GLY", "GLY", "PHE"]},
+      {"auth_residue_range": "85-88", "comp_ids": ["ASN", "LEU", "ALA", "PRO"]}
+    ],
+    "coordinate_proximity": "not assessable for residues with no coordinates",
+    "blocker": "No unsupported residue modeling or omission."
+  },
+  "alternate_locations": {
+    "near_KSA_A800": "none identified in inspected 8 A coordinate scan",
+    "HIS380": {
+      "chain": "A",
+      "atoms": ["N", "CA", "C", "O", "CB", "CG", "ND1", "CD2", "CE1", "NE2"],
+      "altloc_ids": ["A", "B"],
+      "occupancy": 0.5
+    }
+  },
+  "components": {
+    "KSA_A800": "reference ligand; receptor-removal policy required",
+    "SEP": {
+      "observed": ["A257", "B177", "B181"],
+      "meeko_template_presence": "SEP templates exist in Meeko packaged residue-chem-template data",
+      "exact_compatibility": "requires PDB conversion/re-read validation"
+    }
+  },
+  "blockers": [
+    "Unobserved chain-A residues 24-26 and 85-88 adjacent to/broader pocket context have no coordinates.",
+    "Dimer versus monomer receptor scope unresolved.",
+    "Exact missing-pocket atom inventory not established.",
+    "Nearby water density/support unresolved.",
+    "Protonation/hydrogen/charge/PDBQT workflow unresolved.",
+    "Direct Meeko mmCIF input unavailable because ProDy is absent."
+  ],
+  "removed_components": [],
+  "preparation_choices": [],
+  "next_required_step": "Stop. Obtain or scientifically justify a missing-residue policy and exact receptor scope, or select a target with sufficient coordinate completeness.",
+  "limitations": [
+    "No receptor PDBQT produced.",
+    "No missing atoms inferred solely from standard templates.",
+    "No docking run.",
+    "No original structure modified."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "status": "read_only_decision_report",
+  "target": "IL1B",
+  "pdb_id": "8C3U",
+  "final_decision": "NO-GO",
+  "no_go_scope": "scientifically defensible receptor preparation using currently established evidence/environment",
+  "source": "backend/data/raw/protein_structures/8C3U.cif",
+  "evidence_basis": [
+    "8C3U_structural_completeness_report.md",
+    "8C3U_structural_completeness.json",
+    "binding_site_decision_report.md",
+    "8C3U_conversion_validation_report.md",
+    "receptor_preparation_software_audit.md"
+  ],
+  "biological_assembly": {
+    "asymmetric_unit": "Coordinates contain polymer chains A and B.",
+    "pdbx_assembly_records": {
+      "assembly_1": {
+        "oligomeric_details": "monomeric",
+        "oligomeric_count": 1,
+        "asym_id_list": "A,C,E"
+      },
+      "assembly_2": {
+        "oligomeric_details": "monomeric",
+        "oligomeric_count": 1,
+        "asym_id_list": "B,D,F"
+      }
+    },
+    "cross_chain_pocket_evidence": {
+      "T9C_A201_within_5A": ["MET20", "SER21", "GLY22", "PRO23", "LYS63"],
+      "caution": "Cross-chain coordinate proximity does not prove biological dimerization."
+    },
+    "recommendation": "Retain A and B only for an explicitly justified dimer/asymmetric-unit scope; otherwise justify monomer selection and perform sensitivity analysis.",
+    "assumption": "Biological relevance of A/B dimerization remains unresolved."
+  },
+  "T9C_reference": {
+    "A201_atom_count": 35,
+    "B201_atom_count": 35,
+    "recommendation": "Remove selected T9C copies from receptor coordinates and preserve original coordinates/provenance outside receptor files.",
+    "do_not": ["average A/B coordinates", "merge copies", "silently choose A/B without a documented policy"]
+  },
+  "waters": {
+    "A201_within_5A": {
+      "A": [314, 315, 323, 327, 339, 345, 366, 379, 387],
+      "B": [314, 324]
+    },
+    "B201_within_5A": {
+      "B": [306, 310, 319, 323, 328, 330, 332, 354, 373, 396, 397]
+    },
+    "policy": "Per-water density and interaction review; proximity alone is neither retention nor exclusion evidence.",
+    "priority_retention_checks": [
+      "ligand/protein hydrogen-bond geometry",
+      "density/support",
+      "occupancy/alternate-location evidence",
+      "bridging role",
+      "water network duplication"
+    ]
+  },
+  "protonation": {
+    "status": "unresolved",
+    "requirements": [
+      "select and document pH",
+      "validate residue protonation",
+      "document hydrogen addition",
+      "review missing atoms and terminals",
+      "treat T9C ligand protonation independently"
+    ],
+    "environment_limitation": "No complete modern PDB2PQR/PROPKA/Reduce-style protonation/repair stack established."
+  },
+  "SER153": {
+    "A": "unobserved metadata for SER153",
+    "B": "unobserved metadata for SER153",
+    "coordinate_proximity": "not assessable",
+    "recommendation": "Do not model or call near/far; decide later with receptor scope and validate any modeled terminal."
+  },
+  "charge_atom_typing_pdbqt": {
+    "conversion_checked": "Atom/occupancy/identity checks passed for the checked PDB conversion route.",
+    "requirements": [
+      "chain/residue/atom/element preservation",
+      "documented charge model",
+      "protonation/charge validation",
+      "AutoDock atom typing",
+      "PDBQT coverage/duplicate/charge/fixed-field checks",
+      "component omission/retention manifest"
+    ],
+    "limitation": "PDBQT parsing success is not receptor scientific validation."
+  },
+  "readiness_gates": [
+    "biological dimer or monomer scope supported and documented",
+    "T9C reference/receptor-removal policy documented",
+    "per-water density/interaction policy documented",
+    "protonation/charge/hydrogen workflow established",
+    "SER153 treatment documented",
+    "PDBQT atom typing/charge/fixed-field validation completed",
+    "independent primary-density/model review"
+  ],
+  "scope": {
+    "receptor_generated": false,
+    "structure_modified": false,
+    "docking_run": false,
+    "packages_installed": false
+  },
+  "limitations": [
+    "No primary density/map supplied.",
+    "Assembly metadata alone does not verify biological dimer status.",
+    "No final receptor PDBQT or protonation validation exists.",
+    "Water interactions and missing terminal effects remain unresolved."
+  ]
+}

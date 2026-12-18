@@ -69,10 +69,13 @@ export default function Results() {
 <section className="card mt-6 p-5 sm:p-6">
   <div className="flex flex-wrap items-center justify-between gap-3">
     <div>
-      <p className="section-label">Molecular interaction analysis</p>
+      <p className="section-label">Static/imported molecular interaction analysis</p>
       <h2 className="mt-2 text-xl font-semibold text-slate-800">
         Curcumin – MMP-13
       </h2>
+      <p className="mt-2 inline-flex rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-900">
+        Legacy preliminary computational artifact — docking provenance incomplete.
+      </p>
       <p className="mt-1 text-sm text-slate-500">
         PLIP {plip.data?.experiment.plip_version ?? '3.0.0'} interaction analysis
       </p>
@@ -97,7 +100,8 @@ export default function Results() {
           <p className="mt-2 text-2xl font-bold">
             {plip.data.experiment.vina_score_kcal_mol.toFixed(3)}
           </p>
-          <p className="text-xs text-slate-500">kcal/mol</p>
+          <p className="text-xs font-semibold text-amber-800">Unvalidated preliminary score</p>
+          <p className="text-xs text-slate-500">kcal/mol — provenance incomplete</p>
         </div>
         <div className="rounded-xl bg-slate-50 p-4">
           <p className="text-xs text-slate-500">Hydrophobic contacts</p>
@@ -192,6 +196,9 @@ export default function Results() {
         </div>
       ) : (
         <div className="mt-6 space-y-6">
+          <div className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-900">
+            Results below are from an actual <code>/pipeline/run</code> response stored for this browser session. They are distinct from the static/imported Curcumin–MMP-13 PLIP artifact above.
+          </div>
           <div className="flex justify-end">
             <button className="button-secondary" onClick={() => downloadJson('discdocknet-results.json', pipeline)}><Download size={16} /> Export JSON</button>
           </div>
@@ -247,6 +254,9 @@ export default function Results() {
 
         <section className="card p-5 sm:p-6">
           <p className="section-label">Consensus ranking</p>
+          <p className="mt-2 rounded-lg bg-amber-50 p-3 text-xs leading-5 text-amber-900">
+            Illustrative placeholder data, not completed docking results. Replace the example JSON only with scores traceable to actual pipeline runs.
+          </p>
           <form onSubmit={submitConsensus} className="mt-4">
             <label className="field"><span>Scores by target (JSON)</span><textarea className="input min-h-24 font-mono text-xs" value={consensusJson} onChange={(event) => setConsensusJson(event.target.value)} /></label>
             <button className="button-primary mt-3" type="submit" disabled={consensus.loading}>{consensus.loading ? 'Ranking...' : 'Calculate consensus'}</button>

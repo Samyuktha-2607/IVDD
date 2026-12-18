@@ -1,0 +1,203 @@
+{
+  "status": "read_only_feasibility_assessment",
+  "scope": "remaining targets IKBKB/4KIK, MMP13/2OW9, NLRP3/9IHN, SIRT1/4ZZI",
+  "generation_constraints": {
+    "structures_modified": false,
+    "receptor_pdbqt_generated": false,
+    "docking_run": false,
+    "packages_installed": false
+  },
+  "evidence_classification": {
+    "deposited_evidence": "Raw mmCIF categories and coordinates.",
+    "derived_calculation": "Existing ligand centroid/bounds/neighborhood calculations.",
+    "assumption": "Scientific preparation or biological interpretation not established by supplied evidence.",
+    "unresolved": "Required evidence or tooling not established."
+  },
+  "environment": {
+    "gemmi": "0.7.5",
+    "venv311_meeko": "0.8.0",
+    "prody_installed": false,
+    "pdb2pqr_installed": false,
+    "propka_installed": false,
+    "pdbfixer_installed": false,
+    "openmm_installed": false,
+    "vina": {
+      "executable": "C:\\Vina\\vina.exe",
+      "version": "1.2.7",
+      "verification": "AutoDock Vina v1.2.7 --version succeeded"
+    },
+    "assessment": "No remaining target is realistically ready for validated docking today."
+  },
+  "targets": {
+    "IKBKB": {
+      "pdb_id": "4KIK",
+      "experimental_method": "X-RAY DIFFRACTION",
+      "resolution_angstrom": 2.83,
+      "chains": ["A", "B"],
+      "assembly": {
+        "deposited": "PISA author-and-software-defined dimeric assembly",
+        "count": 2,
+        "scope": "A/B/C/D/E/F asym list",
+        "assessment": "Dimer context is relevant; exact interface/pocket relevance unresolved."
+      },
+      "missing": {
+        "metadata_records": 85,
+        "site_relevance": "Exact missing residues relevant to pocket require reconciliation."
+      },
+      "ligands_cofactors_metals_waters": {
+        "ligands": ["KSA A800", "KSA B700"],
+        "metals": "none reported",
+        "cofactors": "none identified",
+        "waters": "deposited; policy unresolved"
+      },
+      "binding_site": {
+        "ligand": "KSA A800",
+        "centroid": [48.383, 30.057, -56.809],
+        "bounds": [[44.787, 52.09], [26.546, 33.406], [-61.815, -52.084]],
+        "dimensions": [19.303, 18.86, 21.731],
+        "support": "coordinate co-complex support; density/interface validation unresolved"
+      },
+      "preparation_requirements": [
+        "dimer/monomer decision",
+        "missing-residue reconciliation",
+        "protonation/hydrogen policy",
+        "charge/atom typing",
+        "SEP handling",
+        "PDBQT validation"
+      ],
+      "environment_can_prepare_defensible_receptor": "No; work possible as future conditional workflow only.",
+      "decision": "CONDITIONAL GO"
+    },
+    "MMP13": {
+      "pdb_id": "2OW9",
+      "experimental_method": "X-RAY DIFFRACTION",
+      "resolution_angstrom": 1.74,
+      "chains": ["A", "B"],
+      "assembly": {
+        "records": "monomeric author records plus PISA/PQS tetrameric software assembly",
+        "assessment": "Chain/assembly scope unresolved."
+      },
+      "missing": {
+        "metadata_records": 7,
+        "site_relevant": ["MET232 alternate conformations", "Lys91 alternate/partial occupancy reconciliation"]
+      },
+      "ligands_cofactors_metals_waters": {
+        "ligands": ["SP6 A501/B501", "HAE A502/B502"],
+        "metals": ["Zn candidates 601/602/606/607", "Ca 603/604/605/608/609/610/611"],
+        "other": ["SO4", "waters"],
+        "existing_prepared_status": "Existing MMP13 PDB/PDBQT artifacts inspected as protein-only."
+      },
+      "binding_site": {
+        "ligand": "SP6 A501",
+        "centroid": [52.703, 9.864, 10.668],
+        "bounds": [[46.87, 57.524], [6.938, 12.097], [6.031, 16.528]],
+        "dimensions": [22.654, 17.159, 22.497],
+        "support": "pocket coordinate inventory; metal-aware receptor chemistry/density unresolved"
+      },
+      "preparation_requirements": [
+        "zinc/calcium parameterization",
+        "coordination shell handling",
+        "HAE/SP6/sulfate/water policy",
+        "alternate conformer selection",
+        "protonation/charge/atom typing"
+      ],
+      "environment_can_prepare_defensible_receptor": "No",
+      "decision": "NO-GO"
+    },
+    "NLRP3": {
+      "pdb_id": "9IHN",
+      "experimental_method": "ELECTRON MICROSCOPY",
+      "resolution_angstrom": 3.06,
+      "chains": ["A"],
+      "assembly": {
+        "deposited": "monomeric author/software assembly",
+        "assessment": "Functional oligomer context unresolved."
+      },
+      "missing": {
+        "metadata_records": 203,
+        "site_relevance": "Large missing-residue metadata set and local map support unresolved."
+      },
+      "ligands_cofactors_metals_waters": {
+        "ligands": ["A1I4G A1103"],
+        "cofactors": ["ADP A1101", "Mg A1102"],
+        "waters": "no solvent atoms deposited in supplied coordinate inventory"
+      },
+      "binding_site": {
+        "ligand": "A1I4G A1103",
+        "centroid": [130.621, 148.728, 197.206],
+        "bounds": [[126.374, 134.725], [140.642, 155.705], [194.257, 199.908]],
+        "dimensions": [20.351, 27.063, 17.651],
+        "support": "coordinate neighborhood; cryo-EM local fit/map support unresolved"
+      },
+      "preparation_requirements": [
+        "primary cryo-EM map/local-fit validation",
+        "ADP/Mg/A1I4G scope",
+        "Mg coordination and ADP charge",
+        "missing residues",
+        "protonation/charge/atom typing"
+      ],
+      "environment_can_prepare_defensible_receptor": "No",
+      "decision": "NO-GO"
+    },
+    "SIRT1": {
+      "pdb_id": "4ZZI",
+      "experimental_method": "X-RAY DIFFRACTION",
+      "resolution_angstrom": 2.7346,
+      "chains": ["A"],
+      "assembly": {
+        "deposited": "PISA dimeric assembly",
+        "count": 2,
+        "assessment": "Dimer/partner relevance to allosteric pocket unresolved."
+      },
+      "missing": {
+        "metadata_records": 21,
+        "site_relevance": "Exact residues relevant to 4TQ/1NS require reconciliation."
+      },
+      "ligands_cofactors_metals_waters": {
+        "ligands": ["4TQ A701", "1NS A702"],
+        "metals": ["Zn A703"],
+        "waters": ["HOH825 within 5 A of 4TQ in existing extraction"],
+        "caution": "4I5I is a separate catalytic/NAD context."
+      },
+      "binding_site": {
+        "ligand": "4TQ A701",
+        "centroid": [2.291, 51.619, -26.453],
+        "bounds": [[-1.401, 5.854], [45.674, 55.499], [-30.447, -20.493]],
+        "dimensions": [19.255, 21.825, 21.954],
+        "support": "allosteric-region coordinate hypothesis; density/1NS role unresolved"
+      },
+      "preparation_requirements": [
+        "allosteric-site identity",
+        "dimer/partner context",
+        "4TQ/1NS/Zn/water policy",
+        "missing residues",
+        "protonation/charge/atom typing"
+      ],
+      "environment_can_prepare_defensible_receptor": "No; possible as future conditional workflow.",
+      "decision": "CONDITIONAL GO"
+    }
+  },
+  "ranked_today_docking_priorities": [
+    {
+      "rank": 1,
+      "target": "IKBKB/4KIK",
+      "reason": "Relative strongest candidate: X-ray, direct KSA co-complex and no reported metal/cofactor. Blockers remain dimer/interface, missing residues, protonation and environment."
+    },
+    {
+      "rank": 2,
+      "target": "SIRT1/4ZZI",
+      "reason": "X-ray allosteric 4TQ coordinates are candidate support, but dimer, 1NS/Zn role, missing residues and site identity require review."
+    },
+    {
+      "rank": 3,
+      "target": "MMP13/2OW9",
+      "reason": "High-resolution X-ray/SP6 coordinates, but metal/cofactor/HAE/alternate/water/parameterization blockers dominate."
+    },
+    {
+      "rank": 4,
+      "target": "NLRP3/9IHN",
+      "reason": "3.06 A cryo-EM, 203 missing-residue metadata records and ADP/Mg/map-support needs make it least immediate."
+    }
+  ],
+  "overall": "No target is currently ranked as validated and ready for today's docking."
+}

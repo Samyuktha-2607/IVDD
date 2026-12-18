@@ -1,0 +1,2732 @@
+{
+  "status": "read_only_structural_completeness_assessment",
+  "source": "C:\\Users\\ponna\\Desktop\\3-1 project\\IVDD\\discdocknet\\backend\\data\\raw\\protein_structures\\8C3U.cif",
+  "temporary_pdb": "C:\\Users\\ponna\\Desktop\\3-1 project\\IVDD\\discdocknet\\backend\\data\\analysis\\protein_structure_audit\\8C3U_conversion_validation_NON_PRODUCTION.pdb",
+  "source_sha256": "9723212714780bd90680cffe3a099ea74b5cf49af925bd32d8282737726d73c2",
+  "temporary_pdb_sha256": "3c86f1317195146b36676dd1380128888976da185497448cef3ba988079e93f0",
+  "gemmi_version": "0.7.5",
+  "scope_disclaimer": "Observed facts are distinguished from standard-template inferences. Missing side-chain atoms are inferred, not direct deposition facts.",
+  "deposited_sequence_length": 153,
+  "entity_mapping": {
+    "entities": {
+      "1": {
+        "length": 153,
+        "sequence": "APVRSLNCTLRDSQQKSLVMSGPYELKALHLQGQDMEQQVVFSMSFVQGEESNDKIPVALGLKEKNLYLSCVLKDDKPTLQLESVDPKNYPKKKMEKRFVFNKIEINNKLEFESAQFPNWYISTSQAENMPVFLGGTKGGQDITDFTMQFVSS",
+        "strand_field": "A,B"
+      }
+    },
+    "label_to_entity": {
+      "A": "1",
+      "B": "1",
+      "C": "2",
+      "D": "2",
+      "E": "3",
+      "F": "3"
+    },
+    "author_to_label": {
+      "A": "A",
+      "B": "B"
+    },
+    "scheme_by_asym": {
+      "A": [
+        {
+          "entity_id": "1",
+          "seq_id": "1",
+          "auth_seq_num": "1",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "2",
+          "auth_seq_num": "2",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "3",
+          "auth_seq_num": "3",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "4",
+          "auth_seq_num": "4",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "5",
+          "auth_seq_num": "5",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "6",
+          "auth_seq_num": "6",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "7",
+          "auth_seq_num": "7",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "8",
+          "auth_seq_num": "8",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "9",
+          "auth_seq_num": "9",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "10",
+          "auth_seq_num": "10",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "11",
+          "auth_seq_num": "11",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "12",
+          "auth_seq_num": "12",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "13",
+          "auth_seq_num": "13",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "14",
+          "auth_seq_num": "14",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "15",
+          "auth_seq_num": "15",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "16",
+          "auth_seq_num": "16",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "17",
+          "auth_seq_num": "17",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "18",
+          "auth_seq_num": "18",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "19",
+          "auth_seq_num": "19",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "20",
+          "auth_seq_num": "20",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "21",
+          "auth_seq_num": "21",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "22",
+          "auth_seq_num": "22",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "23",
+          "auth_seq_num": "23",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "24",
+          "auth_seq_num": "24",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "25",
+          "auth_seq_num": "25",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "26",
+          "auth_seq_num": "26",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "27",
+          "auth_seq_num": "27",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "28",
+          "auth_seq_num": "28",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "29",
+          "auth_seq_num": "29",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "30",
+          "auth_seq_num": "30",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "31",
+          "auth_seq_num": "31",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "32",
+          "auth_seq_num": "32",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "33",
+          "auth_seq_num": "33",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "34",
+          "auth_seq_num": "34",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "35",
+          "auth_seq_num": "35",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "36",
+          "auth_seq_num": "36",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "37",
+          "auth_seq_num": "37",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "38",
+          "auth_seq_num": "38",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "39",
+          "auth_seq_num": "39",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "40",
+          "auth_seq_num": "40",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "41",
+          "auth_seq_num": "41",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "42",
+          "auth_seq_num": "42",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "43",
+          "auth_seq_num": "43",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "44",
+          "auth_seq_num": "44",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "45",
+          "auth_seq_num": "45",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "46",
+          "auth_seq_num": "46",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "47",
+          "auth_seq_num": "47",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "48",
+          "auth_seq_num": "48",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "49",
+          "auth_seq_num": "49",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "50",
+          "auth_seq_num": "50",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "51",
+          "auth_seq_num": "51",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "52",
+          "auth_seq_num": "52",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "53",
+          "auth_seq_num": "53",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "54",
+          "auth_seq_num": "54",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "55",
+          "auth_seq_num": "55",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "56",
+          "auth_seq_num": "56",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "57",
+          "auth_seq_num": "57",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "58",
+          "auth_seq_num": "58",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "59",
+          "auth_seq_num": "59",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "60",
+          "auth_seq_num": "60",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "61",
+          "auth_seq_num": "61",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "62",
+          "auth_seq_num": "62",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "63",
+          "auth_seq_num": "63",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "64",
+          "auth_seq_num": "64",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "65",
+          "auth_seq_num": "65",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "66",
+          "auth_seq_num": "66",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "67",
+          "auth_seq_num": "67",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "68",
+          "auth_seq_num": "68",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "69",
+          "auth_seq_num": "69",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "70",
+          "auth_seq_num": "70",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "71",
+          "auth_seq_num": "71",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "72",
+          "auth_seq_num": "72",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "73",
+          "auth_seq_num": "73",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "74",
+          "auth_seq_num": "74",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "75",
+          "auth_seq_num": "75",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "76",
+          "auth_seq_num": "76",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "77",
+          "auth_seq_num": "77",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "78",
+          "auth_seq_num": "78",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "79",
+          "auth_seq_num": "79",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "80",
+          "auth_seq_num": "80",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "81",
+          "auth_seq_num": "81",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "82",
+          "auth_seq_num": "82",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "83",
+          "auth_seq_num": "83",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "84",
+          "auth_seq_num": "84",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "85",
+          "auth_seq_num": "85",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "86",
+          "auth_seq_num": "86",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "87",
+          "auth_seq_num": "87",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "88",
+          "auth_seq_num": "88",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "89",
+          "auth_seq_num": "89",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "90",
+          "auth_seq_num": "90",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "91",
+          "auth_seq_num": "91",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "92",
+          "auth_seq_num": "92",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "93",
+          "auth_seq_num": "93",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "94",
+          "auth_seq_num": "94",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "95",
+          "auth_seq_num": "95",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "96",
+          "auth_seq_num": "96",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "97",
+          "auth_seq_num": "97",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "98",
+          "auth_seq_num": "98",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "99",
+          "auth_seq_num": "99",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "100",
+          "auth_seq_num": "100",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "101",
+          "auth_seq_num": "101",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "102",
+          "auth_seq_num": "102",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "103",
+          "auth_seq_num": "103",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "104",
+          "auth_seq_num": "104",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "105",
+          "auth_seq_num": "105",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "106",
+          "auth_seq_num": "106",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "107",
+          "auth_seq_num": "107",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "108",
+          "auth_seq_num": "108",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "109",
+          "auth_seq_num": "109",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "110",
+          "auth_seq_num": "110",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "111",
+          "auth_seq_num": "111",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "112",
+          "auth_seq_num": "112",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "113",
+          "auth_seq_num": "113",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "114",
+          "auth_seq_num": "114",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "115",
+          "auth_seq_num": "115",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "116",
+          "auth_seq_num": "116",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "117",
+          "auth_seq_num": "117",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "118",
+          "auth_seq_num": "118",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "119",
+          "auth_seq_num": "119",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "120",
+          "auth_seq_num": "120",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "121",
+          "auth_seq_num": "121",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "122",
+          "auth_seq_num": "122",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "123",
+          "auth_seq_num": "123",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "124",
+          "auth_seq_num": "124",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "125",
+          "auth_seq_num": "125",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "126",
+          "auth_seq_num": "126",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "127",
+          "auth_seq_num": "127",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "128",
+          "auth_seq_num": "128",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "129",
+          "auth_seq_num": "129",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "130",
+          "auth_seq_num": "130",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "131",
+          "auth_seq_num": "131",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "132",
+          "auth_seq_num": "132",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "133",
+          "auth_seq_num": "133",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "134",
+          "auth_seq_num": "134",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "135",
+          "auth_seq_num": "135",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "136",
+          "auth_seq_num": "136",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "137",
+          "auth_seq_num": "137",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "138",
+          "auth_seq_num": "138",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "139",
+          "auth_seq_num": "139",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "140",
+          "auth_seq_num": "140",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "141",
+          "auth_seq_num": "141",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "142",
+          "auth_seq_num": "142",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "143",
+          "auth_seq_num": "143",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "144",
+          "auth_seq_num": "144",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "145",
+          "auth_seq_num": "145",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "146",
+          "auth_seq_num": "146",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "147",
+          "auth_seq_num": "147",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "148",
+          "auth_seq_num": "148",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "149",
+          "auth_seq_num": "149",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "150",
+          "auth_seq_num": "150",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "151",
+          "auth_seq_num": "151",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "152",
+          "auth_seq_num": "152",
+          "auth_chain": "A"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "153",
+          "auth_seq_num": "?",
+          "auth_chain": "A"
+        }
+      ],
+      "B": [
+        {
+          "entity_id": "1",
+          "seq_id": "1",
+          "auth_seq_num": "1",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "2",
+          "auth_seq_num": "2",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "3",
+          "auth_seq_num": "3",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "4",
+          "auth_seq_num": "4",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "5",
+          "auth_seq_num": "5",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "6",
+          "auth_seq_num": "6",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "7",
+          "auth_seq_num": "7",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "8",
+          "auth_seq_num": "8",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "9",
+          "auth_seq_num": "9",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "10",
+          "auth_seq_num": "10",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "11",
+          "auth_seq_num": "11",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "12",
+          "auth_seq_num": "12",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "13",
+          "auth_seq_num": "13",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "14",
+          "auth_seq_num": "14",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "15",
+          "auth_seq_num": "15",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "16",
+          "auth_seq_num": "16",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "17",
+          "auth_seq_num": "17",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "18",
+          "auth_seq_num": "18",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "19",
+          "auth_seq_num": "19",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "20",
+          "auth_seq_num": "20",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "21",
+          "auth_seq_num": "21",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "22",
+          "auth_seq_num": "22",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "23",
+          "auth_seq_num": "23",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "24",
+          "auth_seq_num": "24",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "25",
+          "auth_seq_num": "25",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "26",
+          "auth_seq_num": "26",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "27",
+          "auth_seq_num": "27",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "28",
+          "auth_seq_num": "28",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "29",
+          "auth_seq_num": "29",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "30",
+          "auth_seq_num": "30",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "31",
+          "auth_seq_num": "31",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "32",
+          "auth_seq_num": "32",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "33",
+          "auth_seq_num": "33",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "34",
+          "auth_seq_num": "34",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "35",
+          "auth_seq_num": "35",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "36",
+          "auth_seq_num": "36",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "37",
+          "auth_seq_num": "37",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "38",
+          "auth_seq_num": "38",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "39",
+          "auth_seq_num": "39",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "40",
+          "auth_seq_num": "40",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "41",
+          "auth_seq_num": "41",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "42",
+          "auth_seq_num": "42",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "43",
+          "auth_seq_num": "43",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "44",
+          "auth_seq_num": "44",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "45",
+          "auth_seq_num": "45",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "46",
+          "auth_seq_num": "46",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "47",
+          "auth_seq_num": "47",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "48",
+          "auth_seq_num": "48",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "49",
+          "auth_seq_num": "49",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "50",
+          "auth_seq_num": "50",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "51",
+          "auth_seq_num": "51",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "52",
+          "auth_seq_num": "52",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "53",
+          "auth_seq_num": "53",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "54",
+          "auth_seq_num": "54",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "55",
+          "auth_seq_num": "55",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "56",
+          "auth_seq_num": "56",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "57",
+          "auth_seq_num": "57",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "58",
+          "auth_seq_num": "58",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "59",
+          "auth_seq_num": "59",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "60",
+          "auth_seq_num": "60",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "61",
+          "auth_seq_num": "61",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "62",
+          "auth_seq_num": "62",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "63",
+          "auth_seq_num": "63",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "64",
+          "auth_seq_num": "64",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "65",
+          "auth_seq_num": "65",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "66",
+          "auth_seq_num": "66",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "67",
+          "auth_seq_num": "67",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "68",
+          "auth_seq_num": "68",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "69",
+          "auth_seq_num": "69",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "70",
+          "auth_seq_num": "70",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "71",
+          "auth_seq_num": "71",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "72",
+          "auth_seq_num": "72",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "73",
+          "auth_seq_num": "73",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "74",
+          "auth_seq_num": "74",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "75",
+          "auth_seq_num": "75",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "76",
+          "auth_seq_num": "76",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "77",
+          "auth_seq_num": "77",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "78",
+          "auth_seq_num": "78",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "79",
+          "auth_seq_num": "79",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "80",
+          "auth_seq_num": "80",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "81",
+          "auth_seq_num": "81",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "82",
+          "auth_seq_num": "82",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "83",
+          "auth_seq_num": "83",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "84",
+          "auth_seq_num": "84",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "85",
+          "auth_seq_num": "85",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "86",
+          "auth_seq_num": "86",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "87",
+          "auth_seq_num": "87",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "88",
+          "auth_seq_num": "88",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "89",
+          "auth_seq_num": "89",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "90",
+          "auth_seq_num": "90",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "91",
+          "auth_seq_num": "91",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "92",
+          "auth_seq_num": "92",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "93",
+          "auth_seq_num": "93",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "94",
+          "auth_seq_num": "94",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "95",
+          "auth_seq_num": "95",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "96",
+          "auth_seq_num": "96",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "97",
+          "auth_seq_num": "97",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "98",
+          "auth_seq_num": "98",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "99",
+          "auth_seq_num": "99",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "100",
+          "auth_seq_num": "100",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "101",
+          "auth_seq_num": "101",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "102",
+          "auth_seq_num": "102",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "103",
+          "auth_seq_num": "103",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "104",
+          "auth_seq_num": "104",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "105",
+          "auth_seq_num": "105",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "106",
+          "auth_seq_num": "106",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "107",
+          "auth_seq_num": "107",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "108",
+          "auth_seq_num": "108",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "109",
+          "auth_seq_num": "109",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "110",
+          "auth_seq_num": "110",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "111",
+          "auth_seq_num": "111",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "112",
+          "auth_seq_num": "112",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "113",
+          "auth_seq_num": "113",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "114",
+          "auth_seq_num": "114",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "115",
+          "auth_seq_num": "115",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "116",
+          "auth_seq_num": "116",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "117",
+          "auth_seq_num": "117",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "118",
+          "auth_seq_num": "118",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "119",
+          "auth_seq_num": "119",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "120",
+          "auth_seq_num": "120",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "121",
+          "auth_seq_num": "121",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "122",
+          "auth_seq_num": "122",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "123",
+          "auth_seq_num": "123",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "124",
+          "auth_seq_num": "124",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "125",
+          "auth_seq_num": "125",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "126",
+          "auth_seq_num": "126",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "127",
+          "auth_seq_num": "127",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "128",
+          "auth_seq_num": "128",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "129",
+          "auth_seq_num": "129",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "130",
+          "auth_seq_num": "130",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "131",
+          "auth_seq_num": "131",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "132",
+          "auth_seq_num": "132",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "133",
+          "auth_seq_num": "133",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "134",
+          "auth_seq_num": "134",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "135",
+          "auth_seq_num": "135",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "136",
+          "auth_seq_num": "136",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "137",
+          "auth_seq_num": "137",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "138",
+          "auth_seq_num": "138",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "139",
+          "auth_seq_num": "139",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "140",
+          "auth_seq_num": "140",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "141",
+          "auth_seq_num": "141",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "142",
+          "auth_seq_num": "142",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "143",
+          "auth_seq_num": "143",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "144",
+          "auth_seq_num": "144",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "145",
+          "auth_seq_num": "145",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "146",
+          "auth_seq_num": "146",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "147",
+          "auth_seq_num": "147",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "148",
+          "auth_seq_num": "148",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "149",
+          "auth_seq_num": "149",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "150",
+          "auth_seq_num": "150",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "151",
+          "auth_seq_num": "151",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "152",
+          "auth_seq_num": "152",
+          "auth_chain": "B"
+        },
+        {
+          "entity_id": "1",
+          "seq_id": "153",
+          "auth_seq_num": "?",
+          "auth_chain": "B"
+        }
+      ]
+    },
+    "chains": {
+      "A": {
+        "label_asym": "A",
+        "entity_id": "1",
+        "entity_sequence_length": 153,
+        "scheme_rows": 153
+      },
+      "B": {
+        "label_asym": "B",
+        "entity_id": "1",
+        "entity_sequence_length": 153,
+        "scheme_rows": 153
+      }
+    }
+  },
+  "alternate_location_inventory": {
+    "count": 0,
+    "records": [],
+    "summary": "No alternate-location atoms found."
+  },
+  "chains": {
+    "A": {
+      "deposited_polymer_sequence_length": 153,
+      "observed_polymer_residue_count": 152,
+      "difference_deposited_minus_observed": 1,
+      "unobserved_residue_metadata": [
+        {
+          "author_chain": "A",
+          "residue_name": "SER",
+          "residue_number": 153,
+          "insertion_code": "?",
+          "occupancy_flag": "1",
+          "label_asym_id": "A",
+          "entity_id": "1",
+          "label_seq_id": "153"
+        }
+      ],
+      "explicit_zero_occupancy_atom_records": [],
+      "missing_backbone_atoms_observed_fact": [],
+      "missing_sidechain_atoms_inferred_standard_template": [],
+      "incomplete_residues": [],
+      "binding_site_neighborhoods": {
+        "5.0": {
+          "nearby_residues": [
+            {
+              "chain": "A",
+              "residue": "VAL3",
+              "minimum_distance_to_T9C": 3.913
+            },
+            {
+              "chain": "A",
+              "residue": "SER45",
+              "minimum_distance_to_T9C": 3.586
+            },
+            {
+              "chain": "A",
+              "residue": "PHE46",
+              "minimum_distance_to_T9C": 3.789
+            },
+            {
+              "chain": "A",
+              "residue": "VAL47",
+              "minimum_distance_to_T9C": 3.565
+            },
+            {
+              "chain": "A",
+              "residue": "GLU50",
+              "minimum_distance_to_T9C": 2.944
+            },
+            {
+              "chain": "A",
+              "residue": "LYS55",
+              "minimum_distance_to_T9C": 4.646
+            },
+            {
+              "chain": "A",
+              "residue": "PRO57",
+              "minimum_distance_to_T9C": 3.706
+            },
+            {
+              "chain": "A",
+              "residue": "VAL58",
+              "minimum_distance_to_T9C": 4.378
+            },
+            {
+              "chain": "A",
+              "residue": "ALA59",
+              "minimum_distance_to_T9C": 4.329
+            },
+            {
+              "chain": "A",
+              "residue": "PRO91",
+              "minimum_distance_to_T9C": 4.666
+            },
+            {
+              "chain": "A",
+              "residue": "LYS92",
+              "minimum_distance_to_T9C": 3.698
+            },
+            {
+              "chain": "A",
+              "residue": "LYS93",
+              "minimum_distance_to_T9C": 2.774
+            },
+            {
+              "chain": "A",
+              "residue": "LYS94",
+              "minimum_distance_to_T9C": 3.402
+            },
+            {
+              "chain": "A",
+              "residue": "MET95",
+              "minimum_distance_to_T9C": 2.499
+            },
+            {
+              "chain": "A",
+              "residue": "GLU96",
+              "minimum_distance_to_T9C": 4.609
+            },
+            {
+              "chain": "A",
+              "residue": "LYS97",
+              "minimum_distance_to_T9C": 2.795
+            },
+            {
+              "chain": "A",
+              "residue": "VAL100",
+              "minimum_distance_to_T9C": 3.756
+            },
+            {
+              "chain": "A",
+              "residue": "ASN102",
+              "minimum_distance_to_T9C": 2.872
+            },
+            {
+              "chain": "A",
+              "residue": "ALA115",
+              "minimum_distance_to_T9C": 3.601
+            },
+            {
+              "chain": "B",
+              "residue": "MET20",
+              "minimum_distance_to_T9C": 3.444
+            },
+            {
+              "chain": "B",
+              "residue": "SER21",
+              "minimum_distance_to_T9C": 3.535
+            },
+            {
+              "chain": "B",
+              "residue": "GLY22",
+              "minimum_distance_to_T9C": 2.844
+            },
+            {
+              "chain": "B",
+              "residue": "PRO23",
+              "minimum_distance_to_T9C": 3.433
+            },
+            {
+              "chain": "B",
+              "residue": "LYS63",
+              "minimum_distance_to_T9C": 2.768
+            }
+          ],
+          "incomplete_residues": []
+        },
+        "8.0": {
+          "nearby_residues": [
+            {
+              "chain": "A",
+              "residue": "ALA1",
+              "minimum_distance_to_T9C": 6.374
+            },
+            {
+              "chain": "A",
+              "residue": "PRO2",
+              "minimum_distance_to_T9C": 7.078
+            },
+            {
+              "chain": "A",
+              "residue": "VAL3",
+              "minimum_distance_to_T9C": 3.913
+            },
+            {
+              "chain": "A",
+              "residue": "ARG4",
+              "minimum_distance_to_T9C": 5.784
+            },
+            {
+              "chain": "A",
+              "residue": "SER5",
+              "minimum_distance_to_T9C": 6.661
+            },
+            {
+              "chain": "A",
+              "residue": "MET44",
+              "minimum_distance_to_T9C": 6.642
+            },
+            {
+              "chain": "A",
+              "residue": "SER45",
+              "minimum_distance_to_T9C": 3.586
+            },
+            {
+              "chain": "A",
+              "residue": "PHE46",
+              "minimum_distance_to_T9C": 3.789
+            },
+            {
+              "chain": "A",
+              "residue": "VAL47",
+              "minimum_distance_to_T9C": 3.565
+            },
+            {
+              "chain": "A",
+              "residue": "GLN48",
+              "minimum_distance_to_T9C": 7.305
+            },
+            {
+              "chain": "A",
+              "residue": "GLU50",
+              "minimum_distance_to_T9C": 2.944
+            },
+            {
+              "chain": "A",
+              "residue": "ASN53",
+              "minimum_distance_to_T9C": 7.212
+            },
+            {
+              "chain": "A",
+              "residue": "LYS55",
+              "minimum_distance_to_T9C": 4.646
+            },
+            {
+              "chain": "A",
+              "residue": "ILE56",
+              "minimum_distance_to_T9C": 6.235
+            },
+            {
+              "chain": "A",
+              "residue": "PRO57",
+              "minimum_distance_to_T9C": 3.706
+            },
+            {
+              "chain": "A",
+              "residue": "VAL58",
+              "minimum_distance_to_T9C": 4.378
+            },
+            {
+              "chain": "A",
+              "residue": "ALA59",
+              "minimum_distance_to_T9C": 4.329
+            },
+            {
+              "chain": "A",
+              "residue": "LEU60",
+              "minimum_distance_to_T9C": 7.347
+            },
+            {
+              "chain": "A",
+              "residue": "TYR68",
+              "minimum_distance_to_T9C": 6.873
+            },
+            {
+              "chain": "A",
+              "residue": "TYR90",
+              "minimum_distance_to_T9C": 7.881
+            },
+            {
+              "chain": "A",
+              "residue": "PRO91",
+              "minimum_distance_to_T9C": 4.666
+            },
+            {
+              "chain": "A",
+              "residue": "LYS92",
+              "minimum_distance_to_T9C": 3.698
+            },
+            {
+              "chain": "A",
+              "residue": "LYS93",
+              "minimum_distance_to_T9C": 2.774
+            },
+            {
+              "chain": "A",
+              "residue": "LYS94",
+              "minimum_distance_to_T9C": 3.402
+            },
+            {
+              "chain": "A",
+              "residue": "MET95",
+              "minimum_distance_to_T9C": 2.499
+            },
+            {
+              "chain": "A",
+              "residue": "GLU96",
+              "minimum_distance_to_T9C": 4.609
+            },
+            {
+              "chain": "A",
+              "residue": "LYS97",
+              "minimum_distance_to_T9C": 2.795
+            },
+            {
+              "chain": "A",
+              "residue": "ARG98",
+              "minimum_distance_to_T9C": 6.374
+            },
+            {
+              "chain": "A",
+              "residue": "PHE99",
+              "minimum_distance_to_T9C": 6.538
+            },
+            {
+              "chain": "A",
+              "residue": "VAL100",
+              "minimum_distance_to_T9C": 3.756
+            },
+            {
+              "chain": "A",
+              "residue": "PHE101",
+              "minimum_distance_to_T9C": 6.11
+            },
+            {
+              "chain": "A",
+              "residue": "ASN102",
+              "minimum_distance_to_T9C": 2.872
+            },
+            {
+              "chain": "A",
+              "residue": "ILE104",
+              "minimum_distance_to_T9C": 7.83
+            },
+            {
+              "chain": "A",
+              "residue": "GLU113",
+              "minimum_distance_to_T9C": 6.546
+            },
+            {
+              "chain": "A",
+              "residue": "SER114",
+              "minimum_distance_to_T9C": 6.375
+            },
+            {
+              "chain": "A",
+              "residue": "ALA115",
+              "minimum_distance_to_T9C": 3.601
+            },
+            {
+              "chain": "A",
+              "residue": "GLN116",
+              "minimum_distance_to_T9C": 6.356
+            },
+            {
+              "chain": "A",
+              "residue": "PHE117",
+              "minimum_distance_to_T9C": 7.877
+            },
+            {
+              "chain": "A",
+              "residue": "PRO118",
+              "minimum_distance_to_T9C": 6.065
+            },
+            {
+              "chain": "B",
+              "residue": "VAL19",
+              "minimum_distance_to_T9C": 6.004
+            },
+            {
+              "chain": "B",
+              "residue": "MET20",
+              "minimum_distance_to_T9C": 3.444
+            },
+            {
+              "chain": "B",
+              "residue": "SER21",
+              "minimum_distance_to_T9C": 3.535
+            },
+            {
+              "chain": "B",
+              "residue": "GLY22",
+              "minimum_distance_to_T9C": 2.844
+            },
+            {
+              "chain": "B",
+              "residue": "PRO23",
+              "minimum_distance_to_T9C": 3.433
+            },
+            {
+              "chain": "B",
+              "residue": "TYR24",
+              "minimum_distance_to_T9C": 5.874
+            },
+            {
+              "chain": "B",
+              "residue": "GLU25",
+              "minimum_distance_to_T9C": 6.344
+            },
+            {
+              "chain": "B",
+              "residue": "LEU26",
+              "minimum_distance_to_T9C": 7.979
+            },
+            {
+              "chain": "B",
+              "residue": "LYS27",
+              "minimum_distance_to_T9C": 7.666
+            },
+            {
+              "chain": "B",
+              "residue": "GLN38",
+              "minimum_distance_to_T9C": 6.682
+            },
+            {
+              "chain": "B",
+              "residue": "VAL40",
+              "minimum_distance_to_T9C": 7.254
+            },
+            {
+              "chain": "B",
+              "residue": "LEU62",
+              "minimum_distance_to_T9C": 7.339
+            },
+            {
+              "chain": "B",
+              "residue": "LYS63",
+              "minimum_distance_to_T9C": 2.768
+            },
+            {
+              "chain": "B",
+              "residue": "LEU67",
+              "minimum_distance_to_T9C": 5.889
+            },
+            {
+              "chain": "B",
+              "residue": "LEU82",
+              "minimum_distance_to_T9C": 7.231
+            }
+          ],
+          "incomplete_residues": []
+        }
+      }
+    },
+    "B": {
+      "deposited_polymer_sequence_length": 153,
+      "observed_polymer_residue_count": 152,
+      "difference_deposited_minus_observed": 1,
+      "unobserved_residue_metadata": [
+        {
+          "author_chain": "B",
+          "residue_name": "SER",
+          "residue_number": 153,
+          "insertion_code": "?",
+          "occupancy_flag": "1",
+          "label_asym_id": "B",
+          "entity_id": "1",
+          "label_seq_id": "153"
+        }
+      ],
+      "explicit_zero_occupancy_atom_records": [],
+      "missing_backbone_atoms_observed_fact": [],
+      "missing_sidechain_atoms_inferred_standard_template": [],
+      "incomplete_residues": [],
+      "binding_site_neighborhoods": {
+        "5.0": {
+          "nearby_residues": [
+            {
+              "chain": "B",
+              "residue": "VAL3",
+              "minimum_distance_to_T9C": 3.944
+            },
+            {
+              "chain": "B",
+              "residue": "SER45",
+              "minimum_distance_to_T9C": 3.619
+            },
+            {
+              "chain": "B",
+              "residue": "PHE46",
+              "minimum_distance_to_T9C": 3.757
+            },
+            {
+              "chain": "B",
+              "residue": "VAL47",
+              "minimum_distance_to_T9C": 3.539
+            },
+            {
+              "chain": "B",
+              "residue": "GLU50",
+              "minimum_distance_to_T9C": 2.945
+            },
+            {
+              "chain": "B",
+              "residue": "PRO57",
+              "minimum_distance_to_T9C": 3.717
+            },
+            {
+              "chain": "B",
+              "residue": "VAL58",
+              "minimum_distance_to_T9C": 4.381
+            },
+            {
+              "chain": "B",
+              "residue": "ALA59",
+              "minimum_distance_to_T9C": 4.386
+            },
+            {
+              "chain": "B",
+              "residue": "PRO91",
+              "minimum_distance_to_T9C": 4.608
+            },
+            {
+              "chain": "B",
+              "residue": "LYS92",
+              "minimum_distance_to_T9C": 3.68
+            },
+            {
+              "chain": "B",
+              "residue": "LYS93",
+              "minimum_distance_to_T9C": 2.768
+            },
+            {
+              "chain": "B",
+              "residue": "LYS94",
+              "minimum_distance_to_T9C": 3.413
+            },
+            {
+              "chain": "B",
+              "residue": "MET95",
+              "minimum_distance_to_T9C": 2.511
+            },
+            {
+              "chain": "B",
+              "residue": "GLU96",
+              "minimum_distance_to_T9C": 4.622
+            },
+            {
+              "chain": "B",
+              "residue": "LYS97",
+              "minimum_distance_to_T9C": 2.78
+            },
+            {
+              "chain": "B",
+              "residue": "VAL100",
+              "minimum_distance_to_T9C": 3.775
+            },
+            {
+              "chain": "B",
+              "residue": "ASN102",
+              "minimum_distance_to_T9C": 2.826
+            },
+            {
+              "chain": "B",
+              "residue": "ALA115",
+              "minimum_distance_to_T9C": 3.591
+            }
+          ],
+          "incomplete_residues": []
+        },
+        "8.0": {
+          "nearby_residues": [
+            {
+              "chain": "B",
+              "residue": "ALA1",
+              "minimum_distance_to_T9C": 7.274
+            },
+            {
+              "chain": "B",
+              "residue": "PRO2",
+              "minimum_distance_to_T9C": 7.55
+            },
+            {
+              "chain": "B",
+              "residue": "VAL3",
+              "minimum_distance_to_T9C": 3.944
+            },
+            {
+              "chain": "B",
+              "residue": "ARG4",
+              "minimum_distance_to_T9C": 5.609
+            },
+            {
+              "chain": "B",
+              "residue": "SER5",
+              "minimum_distance_to_T9C": 6.653
+            },
+            {
+              "chain": "B",
+              "residue": "MET44",
+              "minimum_distance_to_T9C": 6.634
+            },
+            {
+              "chain": "B",
+              "residue": "SER45",
+              "minimum_distance_to_T9C": 3.619
+            },
+            {
+              "chain": "B",
+              "residue": "PHE46",
+              "minimum_distance_to_T9C": 3.757
+            },
+            {
+              "chain": "B",
+              "residue": "VAL47",
+              "minimum_distance_to_T9C": 3.539
+            },
+            {
+              "chain": "B",
+              "residue": "GLN48",
+              "minimum_distance_to_T9C": 7.255
+            },
+            {
+              "chain": "B",
+              "residue": "GLU50",
+              "minimum_distance_to_T9C": 2.945
+            },
+            {
+              "chain": "B",
+              "residue": "ASN53",
+              "minimum_distance_to_T9C": 7.183
+            },
+            {
+              "chain": "B",
+              "residue": "LYS55",
+              "minimum_distance_to_T9C": 5.332
+            },
+            {
+              "chain": "B",
+              "residue": "ILE56",
+              "minimum_distance_to_T9C": 6.242
+            },
+            {
+              "chain": "B",
+              "residue": "PRO57",
+              "minimum_distance_to_T9C": 3.717
+            },
+            {
+              "chain": "B",
+              "residue": "VAL58",
+              "minimum_distance_to_T9C": 4.381
+            },
+            {
+              "chain": "B",
+              "residue": "ALA59",
+              "minimum_distance_to_T9C": 4.386
+            },
+            {
+              "chain": "B",
+              "residue": "LEU60",
+              "minimum_distance_to_T9C": 7.426
+            },
+            {
+              "chain": "B",
+              "residue": "TYR68",
+              "minimum_distance_to_T9C": 6.932
+            },
+            {
+              "chain": "B",
+              "residue": "TYR90",
+              "minimum_distance_to_T9C": 7.821
+            },
+            {
+              "chain": "B",
+              "residue": "PRO91",
+              "minimum_distance_to_T9C": 4.608
+            },
+            {
+              "chain": "B",
+              "residue": "LYS92",
+              "minimum_distance_to_T9C": 3.68
+            },
+            {
+              "chain": "B",
+              "residue": "LYS93",
+              "minimum_distance_to_T9C": 2.768
+            },
+            {
+              "chain": "B",
+              "residue": "LYS94",
+              "minimum_distance_to_T9C": 3.413
+            },
+            {
+              "chain": "B",
+              "residue": "MET95",
+              "minimum_distance_to_T9C": 2.511
+            },
+            {
+              "chain": "B",
+              "residue": "GLU96",
+              "minimum_distance_to_T9C": 4.622
+            },
+            {
+              "chain": "B",
+              "residue": "LYS97",
+              "minimum_distance_to_T9C": 2.78
+            },
+            {
+              "chain": "B",
+              "residue": "ARG98",
+              "minimum_distance_to_T9C": 6.411
+            },
+            {
+              "chain": "B",
+              "residue": "PHE99",
+              "minimum_distance_to_T9C": 6.534
+            },
+            {
+              "chain": "B",
+              "residue": "VAL100",
+              "minimum_distance_to_T9C": 3.775
+            },
+            {
+              "chain": "B",
+              "residue": "PHE101",
+              "minimum_distance_to_T9C": 6.081
+            },
+            {
+              "chain": "B",
+              "residue": "ASN102",
+              "minimum_distance_to_T9C": 2.826
+            },
+            {
+              "chain": "B",
+              "residue": "ILE104",
+              "minimum_distance_to_T9C": 7.671
+            },
+            {
+              "chain": "B",
+              "residue": "GLU113",
+              "minimum_distance_to_T9C": 6.457
+            },
+            {
+              "chain": "B",
+              "residue": "SER114",
+              "minimum_distance_to_T9C": 6.338
+            },
+            {
+              "chain": "B",
+              "residue": "ALA115",
+              "minimum_distance_to_T9C": 3.591
+            },
+            {
+              "chain": "B",
+              "residue": "GLN116",
+              "minimum_distance_to_T9C": 6.341
+            },
+            {
+              "chain": "B",
+              "residue": "PHE117",
+              "minimum_distance_to_T9C": 7.856
+            },
+            {
+              "chain": "B",
+              "residue": "PRO118",
+              "minimum_distance_to_T9C": 6.116
+            }
+          ],
+          "incomplete_residues": []
+        }
+      }
+    }
+  },
+  "missing_residue_near_site_assessment": {
+    "A": {
+      "missing_residue_metadata": [
+        {
+          "author_chain": "A",
+          "residue_name": "SER",
+          "residue_number": 153,
+          "insertion_code": "?",
+          "occupancy_flag": "1",
+          "label_asym_id": "A",
+          "entity_id": "1",
+          "label_seq_id": "153"
+        }
+      ],
+      "coordinate_distance_assessment": "not_assessable_without_coordinates_for_unobserved_residue",
+      "near_binding_site_conclusion": "cannot be determined from coordinates; missing residue metadata can only establish that the residue is unobserved"
+    },
+    "B": {
+      "missing_residue_metadata": [
+        {
+          "author_chain": "B",
+          "residue_name": "SER",
+          "residue_number": 153,
+          "insertion_code": "?",
+          "occupancy_flag": "1",
+          "label_asym_id": "B",
+          "entity_id": "1",
+          "label_seq_id": "153"
+        }
+      ],
+      "coordinate_distance_assessment": "not_assessable_without_coordinates_for_unobserved_residue",
+      "near_binding_site_conclusion": "cannot be determined from coordinates; missing residue metadata can only establish that the residue is unobserved"
+    }
+  },
+  "site_comparability": {
+    "assessment": "limited_cautious_comparison",
+    "A_incomplete_residue_count": 0,
+    "B_incomplete_residue_count": 0,
+    "5A_neighborhood_residue_identity_overlap": 18,
+    "5A_neighborhood_residue_identity_A_only": [
+      "GLY22",
+      "LYS55",
+      "LYS63",
+      "MET20",
+      "PRO23",
+      "SER21"
+    ],
+    "5A_neighborhood_residue_identity_B_only": [],
+    "8A_neighborhood_residue_identity_overlap": 39,
+    "8A_neighborhood_residue_identity_A_only": [
+      "GLN38",
+      "GLU25",
+      "GLY22",
+      "LEU26",
+      "LEU62",
+      "LEU67",
+      "LEU82",
+      "LYS27",
+      "LYS63",
+      "MET20",
+      "PRO23",
+      "SER21",
+      "TYR24",
+      "VAL19",
+      "VAL40"
+    ],
+    "8A_neighborhood_residue_identity_B_only": [],
+    "note": "This is a limited comparison of observed residue identities/counts and neighborhood lists; it does not establish equivalent density, occupancies, local conformations or scientific completeness."
+  },
+  "temporary_pdb_corroboration": {
+    "polymer_residue_counts": {
+      "A": 152,
+      "B": 152
+    },
+    "atom_counts": {
+      "A": 1346,
+      "B": 1350
+    },
+    "nonpolymer": {
+      "A": {
+        "T9C": 1,
+        "HOH": 99
+      },
+      "B": {
+        "T9C": 1,
+        "HOH": 103
+      }
+    },
+    "waters": {
+      "A": 99,
+      "B": 103
+    },
+    "t9c": {
+      "A201": 1,
+      "B201": 1
+    }
+  }
+}

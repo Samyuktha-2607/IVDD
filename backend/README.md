@@ -3,15 +3,6 @@
 The DiscDockNet backend exposes FastAPI endpoints for scoring, STRING network
 analysis, MCC hub ranking, and real AutoDock Vina docking runs.
 
-## Setup
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-python -m pip install -r requirements.txt
-uvicorn discdocknet.api:app --reload
-```
-
 ## API areas
 
 - `GET /health` - service and disclaimer status
@@ -19,6 +10,42 @@ uvicorn discdocknet.api:app --reload
 - `POST /scoring/consensus`
 - `POST /network/string`
 - `POST /pipeline/run`
+- `GET /interactions/curcumin-mmp13`
+
+## Setup
+
+The verified active environment uses Python 3.11:
+
+```powershell
+cd backend
+python -m venv .venv311
+.\.venv311\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+Start the API from `backend/`:
+
+```powershell
+uvicorn discdocknet.api:app --reload --host 127.0.0.1 --port 8000
+```
+
+## Static/imported Curcumin-MMP-13 interaction record
+
+`GET /interactions/curcumin-mmp13` serves the repository's static/imported
+`data/results/curcumin_mmp13_plip.json` record. It is not evidence of a
+reproducible `/pipeline/run` session.
+
+The stored `-10.056 kcal/mol` value is a legacy preliminary computational
+artifact with incomplete docking provenance. It should not be presented as
+validated docking or experimental evidence.
+
+## Vina and receptor readiness
+
+The backend can execute `/pipeline/run` with supplied Vina-compatible PDBQT
+inputs and a docking box. Availability of an AutoDock Vina executable does not
+establish receptor readiness: receptor preparation, component/chain/water
+policy, missing residues, protonation, charges and atom typing remain separate
+scientific validation requirements.
 
 Docking endpoints execute Vina only when valid PDBQT receptor and ligand files
 and a docking box are supplied. No docking values are hardcoded or fabricated.
